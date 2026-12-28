@@ -1,0 +1,10 @@
+Xadrez 3D
+Copyright (c) 2026 Marcos Vanier. Todos os direitos reservados.
+
+O código, os modelos das peças, os temas e os textos deste projeto pertencem ao
+autor. Nenhuma parte pode ser copiada, modificada, distribuída ou vendida sem
+autorização por escrito.
+
+As bibliotecas e a fonte de terceiros usadas pelo jogo (three.js, chess.js,
+Capacitor, Noble e Familjen Grotesk) continuam sob as próprias licenças, reproduzidas
+no fim do arquivo index.html.
