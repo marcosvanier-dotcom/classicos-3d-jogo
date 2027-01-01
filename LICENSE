@@ -8,3 +8,7 @@ autorização por escrito.
 As bibliotecas e a fonte de terceiros usadas pelo jogo (three.js, chess.js,
 Capacitor, Noble e Familjen Grotesk) continuam sob as próprias licenças, reproduzidas
 no fim do arquivo index.html.
+
+As figuras das cartas (src/solitario/corte) são desenhos de Dmitry Fomin,
+"English pattern playing cards", publicados no Wikimedia Commons em domínio
+público (CC0 1.0). Foram recortadas e as cores adaptadas. Não pertencem ao autor.
